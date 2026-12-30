@@ -1,0 +1,8 @@
+REM INSERTING into AGRO_OPERATIVA.CLIMA
+SET DEFINE OFF;
+Insert into AGRO_OPERATIVA.CLIMA (ID_CLI,NOM_CLI,EST_ACT_CLI) values ('CLI001','Mediterraneo','1');
+Insert into AGRO_OPERATIVA.CLIMA (ID_CLI,NOM_CLI,EST_ACT_CLI) values ('CLI002','Templado','1');
+Insert into AGRO_OPERATIVA.CLIMA (ID_CLI,NOM_CLI,EST_ACT_CLI) values ('CLI003','Costero','1');
+Insert into AGRO_OPERATIVA.CLIMA (ID_CLI,NOM_CLI,EST_ACT_CLI) values ('CLI004','De Valle','1');
+Insert into AGRO_OPERATIVA.CLIMA (ID_CLI,NOM_CLI,EST_ACT_CLI) values ('CLI005','Semiarido','1');
+Insert into AGRO_OPERATIVA.CLIMA (ID_CLI,NOM_CLI,EST_ACT_CLI) values ('CLI006','Frio de Altura','0');
